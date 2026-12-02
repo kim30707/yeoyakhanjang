@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://yeoyakhanjang.mr-kim4.chatgpt.site/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yeoyakhanjang.mr-kim4.chatgpt.site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yeoyakhanjang.mr-kim4.chatgpt.site/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yeoyakhanjang.mr-kim4.chatgpt.site/ja/"/>
@@ -23,5 +23,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yeoyakhanjang.mr-kim4.chatgpt.site/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yeoyakhanjang.mr-kim4.chatgpt.site/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yeoyakhanjang.mr-kim4.chatgpt.site/"/>
+  </url>
+  <url>
+    <loc>https://yeoyakhanjang.mr-kim4.chatgpt.site/hospital-website/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://yeoyakhanjang.mr-kim4.chatgpt.site/law-firm-website/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
 </urlset>
