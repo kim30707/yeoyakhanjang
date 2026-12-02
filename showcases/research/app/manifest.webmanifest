@@ -1,0 +1,25 @@
+{
+  "id": "/showcases/research/app/",
+  "name": "연구 자료 보관함",
+  "short_name": "연구 자료 보관함",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#67435a",
+  "background_color": "#67435a",
+  "icons": [
+    {
+      "src": "./icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

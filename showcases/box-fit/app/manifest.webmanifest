@@ -1,0 +1,25 @@
+{
+  "id": "/showcases/box-fit/app/",
+  "name": "포장 내측 규격 계산기",
+  "short_name": "포장 내측 규격 계산기",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#8b4834",
+  "background_color": "#8b4834",
+  "icons": [
+    {
+      "src": "./icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

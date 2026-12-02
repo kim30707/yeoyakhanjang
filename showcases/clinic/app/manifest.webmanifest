@@ -1,0 +1,25 @@
+{
+  "id": "/showcases/clinic/app/",
+  "name": "내원 동선 체크",
+  "short_name": "내원 동선 체크",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#285f50",
+  "background_color": "#285f50",
+  "icons": [
+    {
+      "src": "./icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -50,3 +50,18 @@
 - [복지관 요일별 프로그램](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/welfare/)
 - [연구실 공개 기획서 탐색](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/research/)
 - [요양병원 보호자 안내](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/care/)
+
+## 방문자 문의 조사와 기능 웹앱
+
+- [공개 견적 문의 조사와 체험 홈페이지 3종](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/inquiry-top3/) — 2026년 11월 23~29일, 동일 기간 집계가 가능한 16곳에서 방문자가 남긴 게시물 183건을 확인했습니다.
+- [업종별 기능 웹앱 9종](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/apps/) — 각 앱의 실제 기능과 의뢰 시 연결할 수 있는 기술을 소개합니다.
+
+- [홍보 인쇄물 · 재단·도련 계산기](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/print-spec/app/)
+- [맞춤 패키지 · 포장 내측 규격 계산기](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/box-fit/app/)
+- [책자·제본 인쇄 · 책자 두 안 비교기](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/print-run/app/)
+- [병·의원 · 내원 동선 체크](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/clinic/app/)
+- [인테리어 · 마감재 면적 계산기](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/interior/app/)
+- [법률사무소 · 상담 자료 연표](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/law/app/)
+- [복지·사회서비스 · 나의 주간 시간표](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/welfare/app/)
+- [연구실·학술기관 · 연구 자료 보관함](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/research/app/)
+- [요양병원 · 보호자 준비 분담표](https://yeoyakhanjang.mr-kim4.chatgpt.site/showcases/care/app/)

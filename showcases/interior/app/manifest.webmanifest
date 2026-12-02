@@ -1,0 +1,25 @@
+{
+  "id": "/showcases/interior/app/",
+  "name": "마감재 면적 계산기",
+  "short_name": "마감재 면적 계산기",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#795038",
+  "background_color": "#795038",
+  "icons": [
+    {
+      "src": "./icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
