@@ -1,9 +1,9 @@
 const CACHE_PREFIX = "yeoyakhanjang.field-app:care:";
-const CACHE_NAME = CACHE_PREFIX + "b3d190179a2347a71723";
+const CACHE_NAME = CACHE_PREFIX + "4e2c91f328121ee353f2";
 const SCOPE = new URL(self.registration.scope);
 const APP_URL = new URL("./", SCOPE);
 const INDEX_URL = new URL("./index.html", SCOPE);
-const ASSETS = ["./", "./manifest.webmanifest", "./icon192.png", "./icon512.png", "./apple-touch-icon.png", "../../assets/field-app.js", "../../assets/field-app.css", "../../assets/install-app.js", "../../assets/previous-app-tools.js"].map(path => new URL(path, SCOPE).href);
+const ASSETS = ["./", "./manifest.webmanifest", "./icon192.png", "./icon512.png", "./apple-touch-icon.png", "../../assets/field-app.js", "../../assets/field-app.css", "../../assets/install-app.js", "../../assets/source-links.js", "../../assets/previous-app-tools.js"].map(path => new URL(path, SCOPE).href);
 const ALLOWED = new Set(ASSETS);
 
 self.addEventListener("install", event => {

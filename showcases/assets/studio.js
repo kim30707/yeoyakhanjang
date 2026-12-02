@@ -13,7 +13,7 @@ if (channels.has(source) && incoming.get("utm_campaign") === campaign) {
       target.searchParams.set("subject", target.searchParams.get("subject") + " · " + channels.get(source));
       // mailto readers expect percent-encoded spaces in the query.
       link.href = target.href.replace(/\+/g,"%20");
-    } else if (target.origin === location.origin && target.pathname.includes("/showcases/") && target.pathname.endsWith("/")) {
+    } else if (target.origin === location.origin && target.pathname.endsWith("/") && (target.pathname.startsWith("/showcases/") || (target.pathname === "/" && target.hash === "#inquiry"))) {
       target.searchParams.set("utm_source", source);
       target.searchParams.set("utm_campaign", campaign);
       link.href = target.href;

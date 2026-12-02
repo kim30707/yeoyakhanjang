@@ -126,7 +126,8 @@ form.addEventListener("submit", event=>{
     .filter(([,value])=>value).map(([label,value])=>label+" — "+value);
   const serviceName=service.selectedOptions[0].textContent;
   message.value=[copyText.greeting(serviceName),"",details,text,...optional,"",copyText.closing].join("\n");
-  const subject=encodeURIComponent("[SEM-WEB-INQUIRY] "+serviceName);
+  const channel = document.documentElement.dataset.inquiryChannel;
+  const subject=encodeURIComponent("[SEM-WEB-INQUIRY] "+serviceName+(channel ? " · "+channel : ""));
   const body=encodeURIComponent(message.value.replace(/\n/g,"\r\n"));
   directEmail.href="mailto:kim30707@gmail.com?subject="+subject+"&body="+body;
   for(const [platform,link] of destinations){
